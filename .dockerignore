@@ -1,0 +1,58 @@
+# Git
+.git
+.gitignore
+
+# Python cache
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv
+venv
+env
+ENV
+
+# Environment / secrets
+.env
+.env.*
+.gcloud
+*.json
+
+# Logs and generated artifacts
+logs
+*.log
+artifacts
+
+# Dataset / notebooks data
+notebook/data
+data
+dataset
+datasets
+
+# Model/checkpoint files
+*.pt
+*.pth
+*.pkl
+*.pickle
+*.joblib
+
+# Notebook checkpoints
+.ipynb_checkpoints
+
+# IDE/editor
+.vscode
+.idea
+.spyderproject
+.spyproject
+.ropeproject
+tempCodeRunnerFile.py
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker files not needed inside image
+.dockerignore
+docker-compose.override.yml

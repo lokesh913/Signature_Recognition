@@ -9,7 +9,7 @@ cython
 Jinja2
 fastapi
 uvicorn
-ipykernel
+# ipykernel
 matplotlib
 opencv-python
 torch-summary
@@ -18,7 +18,9 @@ albumentations
 python-multipart
 #pycocotools   #Comment when creating Docker Image
 google-cloud-storage
-apache-airflow==2.4.3
+# apache-airflow==2.4.3
 torchvision
-notebook
+# notebook
+# email-validator
+email-validator>=2.0
 -e .
