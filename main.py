@@ -16,11 +16,12 @@ def open_browser():
 
 if __name__ == "__main__":
     print("Signature Recognition API running")
+    print(f"Server bind: http://{APP_HOST}:{APP_PORT}")
     print(f"Local App: http://127.0.0.1:{APP_PORT}/")
     print(f"Swagger UI: http://127.0.0.1:{APP_PORT}/docs")
     print(f"Health Check: http://127.0.0.1:{APP_PORT}/health")
 
-    if os.getenv("AUTO_OPEN_BROWSER", "true").lower() == "true":
+    if os.getenv("AUTO_OPEN_BROWSER", "false").lower() == "true":
         threading.Thread(target=open_browser, daemon=True).start()
 
     app_run(
